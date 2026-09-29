@@ -1,0 +1,3 @@
+//fputc 
+//simple
+//user input
